@@ -4,7 +4,7 @@ There are two kinds of twitch commands:
 Users need to have the right permissions to use these, users on the normal whitelist can only use the normal commands while admins can use both of them.
 
 ## Normal commands (counters)
-All normal ones are built like this: "!mpo *counter* *player* *action*":  
+All normal ones are built like this: "`!mpo *counter* *player* *action*`".  
 "counter" defines which counter should be updated. Possible attributes (if you only saw MPO on-stream you should check out it out as it helps to better understand this):  
 "happening" or "hap"; "minigame" or "mini"; "redspace" or "red"; "running" or "run"; "shopping" or "shop"; "orb"; "candy"; "spinspace" or "spin"; "ztar" or "miniztar" or "minus"; "specialdiceblock" or "specialdice" or "dice".  
 
@@ -22,10 +22,10 @@ Only use a number without a p, +, m, - in front of it to set the counter to a ce
 ## Normal Commands (Current Turn & Coin Star)
 Current turn (max turn can only be changed by admins) & coin star work slightly different:
 
-Current turn works like this: "!mpo turn *action*" (instead of "turn" you can also use "curturn" or "currentturn").  
+Current turn works like this: "`!mpo turn *action*`" (instead of "turn" you can also use "curturn" or "currentturn").  
 Actions work the same way as it did previously: "+1" to add one, "-2" to subtract two and "5" to set it to 5.
 
-Coin star works like this: "!mpo coin *action* *character(s)*" (Instead of "coin" you can also use "coinstar")  
+Coin star works like this: "`!mpo coin *action* *character(s)*`" (Instead of "coin" you can also use "coinstar")  
 Actions work the same way as it did previously: "+10" to add ten, "-5" to subtract five and "53" to set it to 53.  
 For "character(s)" you just enter all players that got the coin star with a space in between like "1 2 4" for players 1, 2 and 4.
 
