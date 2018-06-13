@@ -5,7 +5,7 @@ Users need to have the right permissions to use these, users on the normal white
 
 ## Normal commands (counters)
 All normal ones are built like this: "!mpo *counter* *player* *action*":  
-"counter" defines which counter should be updated. Possible attributes (if you online saw MPO on-stream you should check out it out as it helps to better understand this):  
+"counter" defines which counter should be updated. Possible attributes (if you only saw MPO on-stream you should check out it out as it helps to better understand this):  
 "happening" or "hap"; "minigame" or "mini"; "redspace" or "red"; "running" or "run"; "shopping" or "shop"; "orb"; "candy"; "spinspace" or "spin"; "ztar" or "miniztar" or "minus"; "specialdiceblock" or "specialdice" or "dice".  
 
 "player" defines which player should be updated. Possible values are "1", "2", "3", "4".  
