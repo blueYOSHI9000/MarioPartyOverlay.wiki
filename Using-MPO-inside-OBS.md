@@ -1,5 +1,5 @@
 It is possible to use MPO inside OBS, there are two options to do so, both have greenscreen:
-- ****Window Capture****: Your capturing the browser that runs MPO. With this method you can manually change everything without a problem but the greenscreen effect isn't as good as the browser source one.
+- ****Window Capture****: You're capturing the browser that runs MPO. With this method you can manually change everything without a problem but the greenscreen effect isn't as good as the browser source one.
 - ****Browser Source****: MPO is running inside OBS (no browser required). MPO can only be updated via Twitch chat but the greenscreen effect is better.  
 
 ## Window Capture
