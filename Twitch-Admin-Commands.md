@@ -14,13 +14,13 @@ In case you only want to change the computer status use this command instead: "!
 ## Change Max. turn
 Use "!mpoa maxturn *turns*" (instead of "maxturn" you can also use "max") to update the max. turn. Just insert the number, "+5" or "-2" won't work.
 
-## Reset MPO
-Use "!mpoa reset" to reset all counters (this also gets rid of any saved backup).  
-To reload the whole site (which gets rid of everything temporary) use "!mpoa reloadmpo".
-
 ## Backup & Restore
 Note: This is **not** saved permanently, once the site has been reloaded this will get lost!  
 To backup all counters use "!mpoa backup", to restore them use "!mpoa restore".
+
+## Reset MPO
+Use "!mpoa reset" to reset all counters (this also gets rid of any saved backup).  
+To reload the whole site (which gets rid of everything temporary) use "!mpoa reloadmpo".
 
 ## De/activate counters
 To de/activate counters use "!mpoa activate *counter*" (you can also use "enable", "disable" and "deactivate", same result as it just does the opposite of what the counter already is.)  
@@ -36,6 +36,11 @@ As highlighting, this also requires HTML color (#FFFFFF), anything else won't wo
 
 ## Use ? for a coin star tie
 To use a ? instead of showing multiple characters for a tie, use "!mpoa changetie", it automatically changes it.
+
+## De/activate commands
+To deactivate certain command responses, use "!mpoa activatecmd *command* *on/off*" (Instead of "activatecmd" you can also use "deactivatecmd", "enablecmd", "disablecmd" or "cmd".  
+"**command**" Select one of the following commands (the responses for each command is listed in the MPO settings, helps understanding this): "all" (this deactivates responses altogether, doesn't matter how other commands are set up), "connected" (this isn't affected by the previous one), "help", "completed", "error" or "invalid", "lastmissing" or "missing", "nopermission" or "noperm".  
+"**on/off**" Write "on" or "off" to either de- or activate a command.
 
 ## Add users/admins
 Note: This saves users permanently and uses cookies.  
