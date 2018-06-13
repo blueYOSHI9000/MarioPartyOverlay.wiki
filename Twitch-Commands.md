@@ -26,7 +26,12 @@ Current turn works like this: "!mpo turn *action*" (instead of "turn" you can al
 Actions work the same way as it did previously: "+1" to add one, "-2" to subtract two and "5" to set it to 5.
 
 Coin star works like this: "!mpo coin *action* *character(s)*" (Instead of "coin" you can also use "coinstar")  
-Actions work the same way as it did previously: "+10" to add ten, "-5" to subtract fiveand "53" to set it to 53.  
-For "character(s)" you just enter all players that got the coin star with a space in between:  
-"!mpo coin p10 1": Adds ten coins and sets player one   as the player with the coin star.  
-"!mpo coin p0 1 3 4": Adds no coins and sets player 1, 3 and 4 as the players with the coin star.
+Actions work the same way as it did previously: "+10" to add ten, "-5" to subtract five and "53" to set it to 53.  
+For "character(s)" you just enter all players that got the coin star with a space in between like "1 2 4" for players 1, 2 and 4.
+
+### Examples
+"!mpo curturn p1" Adds 1 to the turn counter.  
+"!mpo currentturn 5" Sets the turn counter to 5.
+
+"!mpo coin p10 1": Adds ten coins and sets player one as the player with the coin star.  
+"!mpo coinstar p0 1 3 4": Adds no coins and sets player 1, 3 and 4 as the players with the coin star.
