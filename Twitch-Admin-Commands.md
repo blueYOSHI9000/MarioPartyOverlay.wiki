@@ -4,7 +4,7 @@ To change characters use this command: "`!mpoa character *player* *character* *c
 "**character**" defines which character should be used. Possible characters: "mario", "luigi", "peach", "yoshi", "wario", "waluigi", "rosalina", "daisy", "toad", "toadette", "dk", "koopa", "boo", "spike", "drybones", "blooper", "shyguy", "hammerbro", "kamek", "birdo", "koopakid"  
 "**com**" defines if the player should be a computer or not, use "com" or "c" if it should be a computer or "nocom", "nc" or "n" if not.
 
-In case you only want to change the computer status use this command instead: "!mpoa computer *player*", it automatically changes the status to the opposite.
+In case you only want to change the computer status use this command instead: "`!mpoa computer *player*`", it automatically changes the status to the opposite.
 
 ### Examples
 "!mpoa char 3 waluigi" Sets Waluigi as player 3, computer status is not changed.  
