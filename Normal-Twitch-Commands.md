@@ -1,8 +1,3 @@
-There are two kinds of twitch commands:
-- The normal ones that update counters. Starts with !mpo.
-- The admin ones that update settings. Starts with !mpo**a**.
-Users need to have the right permissions to use these, users on the normal whitelist can only use the normal commands while admins can use both of them.
-
 ## Counters
 All normal ones are built like this: "`!mpo *counter* *player* *action*`".  
 "counter" defines which counter should be updated. Possible attributes (if you only saw MPO on-stream you should check out it out as it helps to better understand this):  
