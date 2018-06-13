@@ -25,9 +25,9 @@ Current turn (max turn can only be changed by admins) & coin star work slightly 
 Current turn works like this: "`!mpo turn *action*`" (instead of "turn" you can also use "curturn" or "currentturn").  
 Actions work the same way as it did previously: "+1" to add one, "-2" to subtract two and "5" to set it to 5.
 
-Coin star works like this: "`!mpo coin *action* *character(s)*`" (Instead of "coin" you can also use "coinstar")  
+Coin star works like this: "`!mpo coin *action* *player(s)*`" (Instead of "coin" you can also use "coinstar")  
 Actions work the same way as it did previously: "+10" to add ten, "-5" to subtract five and "53" to set it to 53.  
-For "character(s)" you just enter all players that got the coin star with a space in between like "1 2 4" for players 1, 2 and 4.
+For "player(s)" you just enter all players that got the coin star with a space in between like "1 2 4" for players 1, 2 and 4.
 
 ### Examples
 "!mpo curturn p1" Adds 1 to the turn counter.  
