@@ -20,7 +20,7 @@ To backup all counters use "`!mpoa backup`", to restore them use "`!mpoa restore
 
 ## Reset MPO
 Use "`!mpoa reset`" to reset all counters (this also gets rid of any saved backup).  
-To reload the whole site (which gets rid of everything temporary) use "!mpoa reloadmpo".
+To reload the whole site (which gets rid of everything temporary) use "`!mpoa reloadmpo`".
 
 ## De/activate counters
 To de/activate counters use "`!mpoa activate *counter*`" (you can also use "enable", "disable" and "deactivate", same result as it just does the opposite of what the counter already is.)  
