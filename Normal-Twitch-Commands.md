@@ -19,7 +19,7 @@ Only use a number without a p, +, m, - in front of it to set the counter to a ce
 "!mpo spin 4 p1": Adds 1 to the spin space counter for player 4.  
 "!mpo run 1 27": Sets the running counter to 27 for player 1.
 
-## Current turn & coin star)
+## Current turn & coin star
 Current turn (max turn can only be changed by admins) & coin star work slightly different:
 
 Current turn works like this: "`!mpo turn *action*`" (instead of "turn" you can also use "curturn" or "currentturn").  
