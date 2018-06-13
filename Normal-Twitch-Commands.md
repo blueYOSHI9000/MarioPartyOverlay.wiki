@@ -3,7 +3,7 @@ There are two kinds of twitch commands:
 - The admin ones that update settings. Starts with !mpo**a**.
 Users need to have the right permissions to use these, users on the normal whitelist can only use the normal commands while admins can use both of them.
 
-## Normal commands (counters)
+## Counters
 All normal ones are built like this: "`!mpo *counter* *player* *action*`".  
 "counter" defines which counter should be updated. Possible attributes (if you only saw MPO on-stream you should check out it out as it helps to better understand this):  
 "happening" or "hap"; "minigame" or "mini"; "redspace" or "red"; "running" or "run"; "shopping" or "shop"; "orb"; "candy"; "spinspace" or "spin"; "ztar" or "miniztar" or "minus"; "specialdiceblock" or "specialdice" or "dice".  
@@ -19,7 +19,7 @@ Only use a number without a p, +, m, - in front of it to set the counter to a ce
 "!mpo spin 4 p1": Adds 1 to the spin space counter for player 4.  
 "!mpo run 1 27": Sets the running counter to 27 for player 1.
 
-## Normal Commands (Current Turn & Coin Star)
+## Current turn & coin star)
 Current turn (max turn can only be changed by admins) & coin star work slightly different:
 
 Current turn works like this: "`!mpo turn *action*`" (instead of "turn" you can also use "curturn" or "currentturn").  
