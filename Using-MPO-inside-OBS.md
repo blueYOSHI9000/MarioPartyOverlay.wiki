@@ -7,8 +7,10 @@ Run the website in any browser and enable greenscreen in the settings. Then add 
 
 ## Browser Source
 Add a Browser Source to OBS (in newer versions it's just "Browser") and enter the MPO website.  
-At the end of the URl add "?botName=*bot name*&botPass=*bot oauth token*&channel=*channel*", the bots oauth token can be found here: [https://twitchapps.com/tmi/](https://twitchapps.com/tmi/). MPO automatically uses cookies to save this information so you only need to use this URL once, if you don't want to use cookies add "&noCookies=true" to the end.   
+At the end of the URl add "?botName=*bot name*&botPass=*bot oauth token*&channel=*channel*", the bots oauth token can be found here: [https://twitchapps.com/tmi/](https://twitchapps.com/tmi/).  
 The bot should be connected to Twitch now (if it is theres a message in the twitch channel its connected to).
+
+MPO automatically uses cookies to save the information in the URL so you only need to use that URL once, if you don't want to use cookies add "&noCookies=true" to the end. 
 
 ## Greenscreen (for both methods)
 Rightclick on the window capture/browser source and select filters, then add "Color Key" (NOT "Chroma Key"!). You can try out your own settings or use these which should work:  
