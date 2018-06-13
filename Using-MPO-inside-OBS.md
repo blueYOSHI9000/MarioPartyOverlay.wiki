@@ -5,6 +5,8 @@ It is possible to use MPO inside OBS, there are two options to do so, both have 
 ## Window Capture
 Run the website in any browser and enable greenscreen in the settings. Then add a window capture in OBS and select your browser that runs MPO (in some browsers incl. Chrome you need to disable hardware acceleration, else it gives a blackscreen).  
 
+To use the twitch commands with this method you need to login in the settings found at the top.
+
 ## Browser Source
 Add a Browser Source to OBS (in newer versions it's just "Browser") and enter the MPO website.  
 At the end of the URl add "?botName=*bot name*&botPass=*bot oauth token*&channel=*channel*", the bots oauth token can be found here: [https://twitchapps.com/tmi/](https://twitchapps.com/tmi/).  
