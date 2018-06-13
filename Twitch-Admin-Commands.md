@@ -1,6 +1,6 @@
 ## Change Characters
 To change characters use this command: "!mpoa character *player* *character* *com*" (instead of "character" you can also use "char".  
-"**player**" defines what player should be changed, use "1", "2", "3" or "4".
+"**player**" defines what player should be changed, use "1", "2", "3" or "4".  
 "**character**" defines which character should be used. Possible characters: "mario", "luigi", "peach", "yoshi", "wario", "waluigi", "rosalina", "daisy", "toad", "toadette", "dk", "koopa", "boo", "spike", "drybones", "blooper", "shyguy", "hammerbro", "kamek", "birdo", "koopakid"  
 "**com**" defines if the player should be a computer or not, use "com" or "c" if it should be a computer or "nocom", "nc" or "n" if not.
 
