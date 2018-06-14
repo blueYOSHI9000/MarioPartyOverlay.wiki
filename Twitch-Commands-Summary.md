@@ -1,3 +1,11 @@
+There are two kinds of twitch commands:
+- The normal ones that update counters. Starts with !mpo.
+- The admin ones that update settings. Starts with !mpo**a**.
+Users need to have the right permissions to use these, users on the normal whitelist can only use the normal commands while admins can use both of them.  
+
+Heres a in-depth tutorial for all normal commands: [https://github.com/blueYOSHI9000/MarioPartyOverlay/wiki/Normal-Twitch-Commands](https://github.com/blueYOSHI9000/MarioPartyOverlay/wiki/Normal-Twitch-Commands)  
+Heres one for admin commands: [https://github.com/blueYOSHI9000/MarioPartyOverlay/wiki/Twitch-Admin-Commands](https://github.com/blueYOSHI9000/MarioPartyOverlay/wiki/Twitch-Admin-Commands)
+
 ## Normal commands
 
 * `!mpo help`
