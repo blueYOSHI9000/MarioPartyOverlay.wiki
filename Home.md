@@ -1,6 +1,5 @@
 Welcome to the Mario Party Overlay "wiki"!  
-Here you can find some Tutorials, although it's currently not useful as it's about a unreleased version. The current versions Tutorial is on the site itself.  
-The next version should be out in less than a week!
+Here you can find some Tutorials about MPO! If there are any questions left you can contact me (link found under "Useful links & Credits" on MPO) so I can add it to this tutorial, or you can do it on your own. Any help is always appreciated!
 
 ## Index:
 - [Mario Party Overlay Tutorial](https://github.com/blueYOSHI9000/MarioPartyOverlay/wiki/Mario-Party-Overlay-Tutorial)
