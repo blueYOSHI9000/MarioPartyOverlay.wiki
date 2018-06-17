@@ -25,3 +25,8 @@ Users are seperated by a ", "; If "blueYOSHI" and "Robo_Yoshi" should be whiteli
 Unchecking "Enable Commands" will not disable the "connected" message.  
 
 By unchecking a checkbox the command won't be sent anymore. Some commands can also be changed (changing others is a planned feature).
+
+## Mobile version
+The mobile version is quite different from the desktop one. Here you need to select at the top how you want to update the counters, then you press on the counter you want to update (doesn't matter if picture or text).  
+To hide and show counters, change players or update the max. turn you need to press on the "show counter options" at the top left.  
+Pressing on the character images will update the coin star now.
