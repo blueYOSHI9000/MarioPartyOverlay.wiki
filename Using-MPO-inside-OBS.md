@@ -4,6 +4,7 @@ It is possible to use MPO inside OBS, there are two options to do so, both have 
 
 ## Window Capture
 Run the website in any browser and enable greenscreen in the settings. Then add a window capture in OBS and select your browser that runs MPO (in some browsers incl. Chrome you need to disable hardware acceleration, else it gives a blackscreen).  
+Note that there's a "Greenscreen Test" button in the settings, use that if you want to change the filter inside OBS as all images + text is in one place there.  
 
 To use the twitch commands with this method you need to login in the settings found at the top.
 
