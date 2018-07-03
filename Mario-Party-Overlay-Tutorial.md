@@ -18,6 +18,8 @@ Resetting settings will set all settings to default and will delete all cookies.
 Change the name of all players (can also be emotes in case you want to post it in a twitch chat), if nothing is specified it uses the name of the character. Counter speration is used in between counters.  
 Counter order defines which counters are used and in what order, any counter that isn't in the list won't be used. Counter name is what is used to describe the counter, "?" for "Happening" for example.
 
+All avaible counters: "Happening", "Minigame", "Red Space", "Running", "Shopping", "Orb", "Candy", "Spin Space", "Minus Star", "Special Dice", "Turns" and "Coin Star"
+
 ### General Twitch Settings
 Enter your bots name, it's [Oauth token](https://twitchapps.com/tmi/) and the channel the bot should be on.  
 The "Auto-connect" feature only works if you save the settings permanently with cookies.  
