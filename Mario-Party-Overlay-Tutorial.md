@@ -15,8 +15,9 @@ All settings are automatically temporary saved. All save buttons at the bottom u
 Resetting settings will set all settings to default and will delete all cookies.
 
 ### Text Output
-Change the name of all players (can also be emotes in case you want to post it in a twitch chat), if nothing is specified it uses the name of the character. Counter speration is used in between counters.  
-Counter order defines which counters are used and in what order, any counter that isn't in the list won't be used. Counter name is what is used to describe the counter, "?" for "Happening" for example.
+The three options at the top are all connected and will only be used if the first option is checked. If it is checked it will only show who got the bonus star so it won't show all player stats anymore. The second option will show the stats of the leading player. And the last one just lists all characters instead of just "everyone" in case all got a bonus star together.
+Change the name of all players below that (can also be emotes in case you want to post it in a twitch chat), if nothing is specified it uses the name of the character. Counter seperation is used in between counters.  
+Counter order defines which counters are used and in what order, any counter that isn't in the list won't be used. Counter name is what is used to describe the counter, "?" for "Happening" as a example.
 
 All avaible counters: "Happening", "Minigame", "Red Space", "Running", "Shopping", "Orb", "Candy", "Spin Space", "Minus Star", "Special Dice", "Turns" and "Coin Star"
 
