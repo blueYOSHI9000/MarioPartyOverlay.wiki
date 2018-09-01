@@ -9,4 +9,5 @@ Rightclick on window capture in OBS and select filters, then add "Color Key" (NO
 - Smoothness on 255
 You can change the background color in the MPO settings.  
 
-Note that there's a "Greenscreen Test" button in the settings, use that if you want to change some stuff as all images + text is in one place there.
+Note that there's a "Greenscreen Test" button in the settings, use that if you want to change some stuff as all images + text is in one place there.  
+Another useful thing is the "Enable Drag 'n' Drop" feature in the settings, it allows you to move all counters so it can perfectly fit in your layout (the positions can't be saved however, you also need to reload in order to reset positions).
