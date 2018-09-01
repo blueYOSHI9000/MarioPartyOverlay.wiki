@@ -6,7 +6,7 @@ Go to the MPO settings and enable greenscreen.
 Rightclick on window capture in OBS and select filters, then add "Color Key" (NOT "Chroma Key"!). You can try out your own settings or use these which should work:  
 - Key Color Type: "Blue"
 - Similarity on 226
-- Smoothness on 575
+- Smoothness on 255
 You can change the background color in the MPO settings.  
 
 Note that there's a "Greenscreen Test" button in the settings, use that if you want to change some stuff as all images + text is in one place there.
