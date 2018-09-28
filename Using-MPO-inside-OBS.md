@@ -6,7 +6,7 @@ Go to the MPO settings and enable greenscreen.
 Rightclick on window capture in OBS and select filters, then add "Color Key" (NOT "Chroma Key"!). You can try out your own settings or use these which should work:  
 - Key Color Type: "Blue"
 - Similarity on 156 (226 for the head-only icons)
-- Smoothness on 249 (255 for the head-only icons)
+- Smoothness on 249 (255 for the head-only icons)  
 (Note that it's only so low for the default icons due to Toad, if you don't use him you should be able to use higher numbers which likely results in a better greenscreen effect)  
 You can change the background color in the MPO settings.  
 
