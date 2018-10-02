@@ -1,0 +1,23 @@
+## Explanation
+Bonus Stars are always given at the very end of a game, directly before the winner is determined. There are a lot of different bonus stars (list is below), each game has different ones. They reward certain players that met certain conditions throughout the game, like won the most minigames or landed on the most happening spaces.  
+Mario Party Advance and Island Tour don't have bonus stars, all other games except 10 give 3 bonus stars, Mario Party 10 gives 2 instead.
+They count towards the star counter like any other normal star would. In Mario Party 9 and 10 they give 5 mini-stars instead, on the [DK's Jungle Ruins](https://www.mariowiki.com/DK%27s_Jungle_Ruins) board in MP9 it gives 10 bananas.
+
+## List
+| Bonus Star Name | Image | Games | Explanation |
+| --- | --- | --- | --- |
+| Coin | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/coin.png" width="30px"> | 1-5 | This is given to whoever had the highest coin count in the game.
+| Happening | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/happening.png" width="30px"> | 1-8 & DS | This is given to whoever landed on the most Happening spaces. |
+| Minigame | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/minigame.png" width="30px"> | 1-10 & DS <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/tie.png" width="115px" height="1px"> | This is given to whoever earned the most coins/mini-stars in minigames (prior to MP5 coins earned in battles, duels, Game Guy and Donkey Kong minigames didn't count). In MPDS wins count instead of coins. |
+| Red | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/redspace.png" width="30px"> | 7 & 8 | This is given to whoever landed on the most red spaces. |
+| Running/Far | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/running.png" width="30px"> | 7-10 & DS | This is given to whoever walked the furthest (Only the distance counts, not the numbers from the dice! Some events stop you immediately without being able to finish walking). |
+| Slow | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/running.png" width="30px"> | 9 & 10 | This is given to whoever walked the least (Like the running/far star, only the distance counts). |
+| Shopping | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/shopping.png" width="30px"> | 7 & 8 | This is given to whoever spent the most coins in a shop. |
+| Orb | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/orb.png" width="30px"> | 6 & 7 | This is given to whoever used the most orbs. |
+| Candy | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/candy.png" width="30px"> | 8 | This is given to whoever used the most candies. |
+| Item | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/item.png" width="30px"> | DS | This is given to whoever used the most items. |
+| Friendship | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/friendspace.png" width="30px"> | DS | This is given to whoever landed on the most friendship spaces. |
+| Hex | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/hex.png" width="30px"> | DS | This is given to whoever placed the most hexes. |
+| Spin | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/spinspace.png" width="30px"> | 9 | This is given to whoever landed on the most spin spaces. |
+| Minus | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/miniztar.png" width="30px"> | 9 & 10 | This is given to whoever collected the most Mini-Ztars. |
+| Dice Block | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/specialdice.png" width="30px"> | 9 & 10 | This is given to whoever used the most special dice blocks. |
