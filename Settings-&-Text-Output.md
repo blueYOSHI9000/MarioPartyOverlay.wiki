@@ -17,4 +17,4 @@ Below that you can change the name for the players (can also be emotes in case y
 Counter seperation is used in between counters.  
 Counter order defines which counters are used and in what order, any counter that isn't in the list won't be used. Counter name is what is used to describe the counter, "?" for "Happening" as a example (this can be whatever you want it to be).
 
-All avaible counters: "Stars", "Coins" "Happening", "Minigame", "Red Space", "Running", "Shopping", "Orb", "Candy", "Item", "Friendship", "Hex" "Spin Space", "Minus Star", "Special Dice", "Turns" and "Coin Star".
+All avaible counters: "Stars", "Coins", "Happening", "Minigame", "Red Space", "Running", "Shopping", "Orb", "Candy", "Item", "Friendship", "Hex" "Spin Space", "Minus Star", "Special Dice", "Turns" and "Coin Star".
