@@ -19,7 +19,7 @@ They count towards the star counter like any other normal star would. In Mario P
 | Friendship | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/friendspace.png" width="30px"> | DS | This is given to whoever landed on the most friendship spaces. |
 | Hex | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/hex.png" width="30px"> | DS | This is given to whoever placed the most hexes. |
 | Spin | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/spinspace.png" width="30px"> | 9 | This is given to whoever landed on the most spin spaces. |
-| Minus | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/miniztar.png" width="30px"> | 9, 10 | This is given to whoever collected the most Mini-Ztars. |
+| Minus | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/minus.png" width="30px"> | 9, 10 | This is given to whoever collected the most Mini-Ztars. |
 | Dice Block | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/specialdice.png" width="30px"> | 9, 10 | This is given to whoever used the most special dice blocks. |
 | Balloon | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/balloon.png" width="30px"> | SR, TT100 | This is given to whoever collected the most balloons. |
 | Ally | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/ally.png" width="30px"> | SMP | This is given to whoever has the most allies. |
