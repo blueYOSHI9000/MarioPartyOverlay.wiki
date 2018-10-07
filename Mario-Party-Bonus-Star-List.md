@@ -22,7 +22,7 @@ They count towards the star counter like any other normal star would. In Mario P
 | Minus | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/minus.png" width="30px"> | 9, 10 | This is given to whoever collected the most Mini-Ztars. |
 | Dice Block | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/specialdice.png" width="30px"> | 9, 10 | This is given to whoever used the most special dice blocks. |
 | Balloon | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/balloon.png" width="30px"> | SR, TT100 | This is given to whoever collected the most balloons. |
+| Buddy | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/buddy.png" width="30px"> | SR, SMP | This is given to whoever "ended up with just the right ally". This seems to be purely random. |
 | Ally | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/ally.png" width="30px"> | SMP | This is given to whoever has the most allies. |
 | Stompy | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/stompy.png" width="30px"> | SMP | This is given to whoever stomped on the most rivals. Only achievable in Partner Party. |
 | Doormat | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/doormat.png" width="30px"> | SMP | This is given tho whoever got stomped on the most. Only achievable in Partner Party. |
-| Buddy | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/buddy.png" width="30px"> | SR, SMP | This is given to whoever "ended up with just the right ally". This seems to be purely random. |
