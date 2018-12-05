@@ -1,4 +1,5 @@
-In this page all the basics of MPO are explained.
+In this page all the basics of MPO are explained.  
+Settings are explained [here](https://github.com/blueYOSHI9000/MarioPartyOverlay/wiki/Settings-&-Text-Output).
 
 ## Page Layout
 You can click on the numbers to increase it (called counters), by holding Ctrl or checking the 'Minus' checkbox it decreases the counters instead.  
