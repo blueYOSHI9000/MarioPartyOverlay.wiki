@@ -1,10 +1,12 @@
 ## Settings
-Settings can be accessed at the top, most settings should be obvious enough so they won't be explained here.
-All settings are automatically temporary saved. All save buttons at the bottom use the local storage to save it permanently.  
-Resetting settings will set all settings to default and will clear the local storage.
+Settings can be accessed at the top, most settings should be obvious enough so they won't be explained here.  
+All settings are applied automatically, the save button just saves them permanently (not getting deleted after a site reload).
 
 - Enable Drag 'n' Drop: If this is enabled you can move the counters the way you want them to be. The positions can't be saved and the site needs to be reloaded in order to reset the positions.  
-- Enable Counter Highlight: This will highlight all bonus stars so it's easier to spot who got them.
+- Enable Counter Highlight: This will highlight all bonus stars so it's easier to spot who got them.  
+- Don't use ties for the Coin Star: If this is actived you can't give the coin-star to multiple characters, instead the ? can be used (this is also used for Text Output).
+- Save counters permanently (not getting deleted on site reload): This only affects the save and reload feature, this won't automatically save them!
+- Clear local storage: Everything saved permanently in MPO will be deleted by doing this which means the next time you open MPO it's like you open it the first time.
 
 ## Text Output
 Text Output can be accessed when clicking on the "Generate & Copy" button outside of the settings. It will output all counters as text.  
