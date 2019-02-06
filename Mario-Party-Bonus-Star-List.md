@@ -7,7 +7,7 @@ They count towards the star counter like any other normal star would. In Mario P
 ## List
 | Bonus Star Name | Image | Games | Explanation |
 | --- | --- | --- | --- |
-| Coin/Rich | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/coin.png" width="30px"> | 1-5, SMP | This is given to whoever had the highest coin count in the game.
+| Coin/Rich | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/coins.png" width="30px"> | 1-5, SMP | This is given to whoever had the highest coin count in the game.
 | Happening/  Eventful | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/happening.png" width="30px"> | 1-8, DS, SMP | This is given to whoever landed on the most Happening spaces. |
 | Minigame/  Champion | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/minigame.png" width="30px"> | 1-10, DS, SMP | This is given to whoever earned the most coins/mini-stars in minigames (prior to MP5 coins earned in battles, duels, Game Guy and Donkey Kong minigames didn't count). In MPDS wins count instead of coins. |
 | Red/Unlucky | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/redspace.png" width="30px"> | 7, 8, SMP | This is given to whoever landed on the most red/bad luck spaces. |
