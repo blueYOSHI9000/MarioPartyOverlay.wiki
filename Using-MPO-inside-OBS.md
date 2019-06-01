@@ -1,5 +1,7 @@
+Reminder: MPO has a popout feature which opens a new window for settings (bottom left inside settings). Useful for switching games/characters etc while recording.
+
 ## Add Window Capture
-Run the website in any browser and add window capture in OBS and select your browser that runs MPO (in some browsers incl. Chrome you need to disable hardware acceleration, else it gives a blackscreen).  
+Run the website in any browser and add window capture in OBS and select your browser that runs MPO (in some browsers incl. Chrome you need to disable hardware acceleration, else it gives a blackscreen) and disable your cursor so it doesn't get recorded.  
 
 ## Create Greenscreen effect
 Go to the MPO settings and enable greenscreen.  
