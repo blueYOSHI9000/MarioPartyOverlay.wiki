@@ -1,3 +1,5 @@
+[Direct link back to MPO (bonus star tracker)](https://blueyoshi9000.github.io/MarioPartyOverlay/)
+
 ## Explanation
 Bonus Stars are always given at the very end of a game, directly before the winner is determined. There are a lot of different bonus stars (list is below), each game has different ones. They reward certain players that met certain conditions throughout the game, like won the most minigames or landed on the most happening spaces.  
 
