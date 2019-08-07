@@ -18,13 +18,17 @@ They count towards the star counter like any other normal star would. In Mario P
 | Shopping | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/shopping.png" width="30px"> | 7, 8 | This is given to whoever spent the most coins in a shop. |
 | Orb | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/orb.png" width="30px"> | 6, 7 | This is given to whoever used the most orbs. |
 | Candy | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/candy.png" width="30px"> | 8 | This is given to whoever used the most candies. |
+| Dice Block | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/mp9/item.png" width="30px"> | 9, 10 | This is given to whoever used the most special dice blocks. |
 | Item | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/item.png" width="30px"> | DS, SR, TT100, SMP | This is given to whoever used the most items. |
 | Friendship | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/friendspace.png" width="30px"> | DS | This is given to whoever landed on the most friendship spaces. |
 | Hex | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/hex.png" width="30px"> | DS | This is given to whoever placed the most hexes. |
 | Spin | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/spinspace.png" width="30px"> | 9 | This is given to whoever landed on the most spin spaces. |
 | Minus | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/minus.png" width="30px"> | 9, 10 | This is given to whoever collected the most Mini-Ztars. |
-| Dice Block | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/specialdice.png" width="30px"> | 9, 10 | This is given to whoever used the most special dice blocks. |
 | Balloon | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/balloon.png" width="30px"> | SR, TT100 | This is given to whoever collected the most balloons. |
+| Almost | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/almost.png" width="30px"> | SR, TT100 | This is given to whoever got the least star balloons. |
+| Loner | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/loner.png" width="30px"> | SR | This is given to whoever spent the least amount of time with allies. |
+| Duel | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/duel.png" width="30px"> | SR | This is given to whoever won the most duels. |
+| Wanderer | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/wanderer.png" width="30px"> | SR | This is given to whoever started the least boss battles. |
 | Buddy | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/buddy.png" width="30px"> | SR, SMP | This is given to whoever "ended up with just the right ally". This seems to be purely random. |
 | Ally | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/ally.png" width="30px"> | SMP | This is given to whoever has the most allies. |
 | Stompy | <img src="https://github.com/blueYOSHI9000/MarioPartyOverlay/blob/master/img/stompy.png" width="30px"> | SMP | This is given to whoever stomped on the most rivals. Only achievable in Partner Party. |
