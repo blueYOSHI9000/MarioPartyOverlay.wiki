@@ -1,5 +1,7 @@
 **This site is outdated. Use [this](https://blueyoshi9000.github.io/MarioPartyOverlay/bonus.html) instead.**
 
+***
+
 ## Explanation
 Bonus Stars are always given at the very end of a game, directly before the winner is determined. There are a lot of different bonus stars (list is below), each game has different ones. They reward certain players that met certain conditions throughout the game, like won the most minigames or landed on the most happening spaces.  
 
