@@ -7,11 +7,9 @@ Run the website in any browser and add window capture in OBS and select your bro
 Go to the MPO settings and enable greenscreen.  
 Rightclick on window capture in OBS and select filters, then add "Color Key" (NOT "Chroma Key"!). You can try out your own settings or use these which should work:  
 - Key Color Type: "Blue"
-- Similarity on 156 (226 for the Mario Kart 8 icons)
-- Smoothness on 249 (255 for the Mario Kart 8 icons)
+- Similarity on 156
+- Smoothness on 249
 
-(Note that it's only so low for the default icons due to Toad, if you don't use him you should be able to use higher numbers which likely results in a better greenscreen effect)  
-You can change the background color in the MPO settings.  
+You can change the background color in the MPO settings, these numbers were for the default color (#0000FF).  
 
-Reminder that there's a "Greenscreen Test" button in the settings, use that if you want to change some stuff as all images + text is in one place there.  
-Another useful thing is the "Enable Drag 'n' Drop" feature in the settings, it allows you to move all counters so it can perfectly fit in your layout (the positions can't be saved however, you also need to reload in order to reset positions).
+Another useful thing is the "Enable Drag 'n' Drop" feature in the settings, it allows you to move all counters so it can perfectly fit in your layout.
