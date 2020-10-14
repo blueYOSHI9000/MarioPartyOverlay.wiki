@@ -1,4 +1,5 @@
-**This site is outdated. Use [this](https://blueyoshi9000.github.io/MarioPartyOverlay/bonus.html) instead.**
+# IMPORTANT
+**This site is outdated. Use [this updated and interactive version](https://blueyoshi9000.github.io/MarioPartyOverlay/bonus.html) instead. Thank you!**
 
 ***
 
